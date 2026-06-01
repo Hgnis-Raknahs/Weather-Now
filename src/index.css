@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html,
+body,
+#root {
+    /* @apply h-fit bg-neutral900; */
+}
+
+@theme {
+    /* colors */
+    --color-neutral900: #02012c;
+    --color-neutral800: #262540;
+    --color-neutral700: #302f4a;
+    --color-neutral600: #3c3b5e;
+    --color-neutral300: #acacb7;
+    --color-neutral200: #d4d3d9;
+
+    --color-orange500: #ff820a;
+
+    --color-blue500: #4658d9;
+    --color-blue700: #2b1b9c;
+
+    /* font */
+    --font-dmSans: "DM Sans", sans-serif;
+    --font-bg: "Bricolage Grotesque", sans-serif;
+}
+
+.text-preset-1 {
+    @apply text-[80px] sm:text-[90px] lg:text-[72px] xl:text-8xl leading-[100%] tracking-[4px] italic font-semibold font-dmSans;
+}
+
+.text-preset-2 {
+    @apply text-[52px] leading-[120%] tracking-normal font-bold font-bg;
+}
+
+.text-preset-3 {
+    @apply text-[24px] sm:text-[28px] lg:text-[25px] xl:text-[32px] leading-[100%] tracking-normal font-light font-dmSans;
+}
+
+.text-preset-4 {
+    @apply text-[24px] md:text-[28px] leading-[120%] tracking-normal font-bold font-dmSans;
+}
+
+.text-preset-5 {
+    @apply text-[20px] leading-[120%] tracking-normal font-medium font-dmSans;
+}
+
+.text-preset-5-medium {
+    @apply text-[20px] leading-[120%] tracking-normal font-medium font-dmSans;
+}
+
+.text-preset-6 {
+    @apply text-[18px] leading-[120%] tracking-normal font-medium font-dmSans;
+}
+
+.text-preset-7 {
+    @apply text-[16px] leading-[120%] tracking-normal font-medium font-dmSans;
+}
+
+.text-preset-8 {
+    @apply text-[14px] leading-[120%] tracking-normal font-medium font-dmSans pl-2;
+}
+
+.scrollbar {
+    overflow: scroll;
+    scrollbar-color: red orange;
+    scrollbar-width: thin;
+}
+
+/* Hide scrollbar for Chrome, Safari, and newer Edge (WebKit) */
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for Firefox and older IE/Edge */
+.hide-scrollbar {
+    /* Firefox */
+    scrollbar-width: none;
+    /* IE and Edge */
+    -ms-overflow-style: none;
+}
