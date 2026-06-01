@@ -27,6 +27,10 @@ body,
     /* font */
     --font-dmSans: "DM Sans", sans-serif;
     --font-bg: "Bricolage Grotesque", sans-serif;
+
+    /* background images */
+    --background-image-large: url('/images/bg-today-large.svg');
+    --background-image-small: url('/images/bg-today-small.svg');
 }
 
 .text-preset-1 {

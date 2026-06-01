@@ -75,8 +75,7 @@ function CurrentWeather({
         <section className="flex flex-col gap-5">
             <div
                 className={`w-full h-71.5 bg-slate-500 overflow-hidden rounded-[20px] px-6 py-4 flex flex-col items-center justify-between
-                bg-[url(images/bg-today-small.svg)] md:bg-[url(images/bg-today-large.svg)]
-                lg:bg-[url(images/bg-today-large.svg)] bg-no-repeat bg-cover bg-center md:flex-row `}>
+                bg-small md:bg-large bg-no-repeat bg-cover bg-center md:flex-row `}>
                 <div className="w-full sm:w-6/12 flex gap-2 md:gap-1 flex-col items-center md:items-start md:mr-auto">
                     <h3 className="location text-preset-4 text-white text-center md:text-left">
                         {`${location ?? ""}${state && state !== location && state !== country ? `, ${state}` : ""}${country && country !== location ? `, ${country}` : ""}`}
